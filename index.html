@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Zeus Castillo · Automation Engineer</title>
-<meta name="description" content="Zeus Castillo, ingeniero de automatización freelance en Málaga. Automatizo procesos: software PLC, supervisión, comunicaciones industriales y puesta en marcha. España, Francia y Suiza.">
+<meta name="description" content="Zeus Castillo, ingeniero de automatización freelance en Málaga. Automatizo procesos: software PLC, supervisión, comunicaciones industriales y puesta en marcha. En remoto y en planta.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
@@ -14,7 +14,11 @@
 <meta property="og:description" content="Freelance automation engineer based in Málaga. PLC software, user interfaces and communication between systems, from design to commissioning.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://zeuscastillo.com/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://zeuscastillo.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Zeus Castillo · Automation and controls for critical systems">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{
   color-scheme:light;
@@ -210,7 +214,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow" data-t="services.eyebrow"></p>
-        <div><h2 data-t="services.title"></h2><p class="sec-intro" data-t="services.intro"></p></div>
+        <div><h2 data-t="services.title"></h2><p class="sec-intro" data-t="services.intro" data-html></p></div>
       </div>
       <div class="services" id="services"></div>
     </div>
@@ -263,7 +267,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <div class="channel">
           <span class="k">Email</span>
           <a id="mail" href="mailto:hello@zeuscastillo.com">hello@zeuscastillo.com</a>
-          <button type="button" class="copy" id="copy-mail" data-t="contact.copy"></button>
         </div>
         <div class="channel">
           <span class="k">LinkedIn</span>
@@ -297,12 +300,12 @@ const I18N = {
     "who.role":"Automation Engineer · Freelance","who.where":"Málaga, España",
     "act.title":"Actividad reciente",
     "activity":[
+      {org:"Institut Laue-Langevin",title:"Cubas de Langmuir y de adsorción",text:"Diagnóstico de incidencias en planta y recodificación de la comunicación serie entre el PLC y la electrónica del instrumento.",status:"En curso",st:"ongoing",id:"langmuir"},
       {org:"Institut Laue-Langevin",title:"Almacenamiento de helio",text:"Depuración y reescritura del PLC y actualización de la HMI del sistema de recuperación de helio.",status:"En servicio",st:"live",id:"he-storage"},
-      {org:"ISSE",title:"SECoP v2.0 para PLC",text:"Librería y generador de código. Integrado en alta presión; cubas de Langmuir y adsorción en curso.",status:"En curso",st:"ongoing",id:"secop"},
-      {org:"Institut Laue-Langevin",title:"Librería CANopen en CODESYS",text:"Control del controlador de posición EPOS2 de Maxon para bombas de alta presión.",status:"Entregado",st:"done",id:"canopen"},
+      {org:"ISSE",title:"SECoP v2.0 para PLC",text:"Librería y generador de código. Integrado en alta presión y en las cubas de Langmuir y de adsorción.",status:"Entregado",st:"done",id:"secop"},
       {org:"Institut Laue-Langevin",title:"Balanza de dewars de helio",text:"Lectura automática del código del dewar, pesaje, informes e interfaz de usuario. Protocolo TCP a medida.",status:"En servicio",st:"live",id:"lhe-scale"}
     ],
-    "services.eyebrow":"Servicios","services.title":"Qué hago","services.intro":"Trabajo por proyecto o integrado en tu equipo, en remoto o en planta para la puesta en marcha. Me encargo de todo el ciclo: especificación, desarrollo, pruebas y puesta en marcha. También hago ingeniería inversa, depuro o actualizo tu programa en funcionamiento y pongo al día la especificación.",
+    "services.eyebrow":"Servicios","services.title":"Qué hago","services.intro":"Trabajo por proyecto o integrado en tu equipo, en remoto o en planta para la puesta en marcha. Me encargo de todo el ciclo: especificación, desarrollo, pruebas y puesta en marcha. También hago ingeniería inversa, depuro o actualizo tu programa en funcionamiento y pongo al día la especificación.<br><br><strong>¿No sabes por dónde empezar?</strong><br>Hago un diagnóstico de tu instalación con informe y propuestas de mejora, o te asesoro como consultor.",
     "services":[
       ["IEC 61131-3","Software PLC","Programas, librerías y bloques de función reutilizables, con estructuras pensadas para que otros equipos puedan construir sobre ellas."],
       ["HMI · SCADA · App de usuario","Supervisión y control","Aplicaciones para controlar y monitorizar tu instalación: interfaces de usuario, acceso remoto, alarmas y secuencias automáticas."],
@@ -316,7 +319,7 @@ const I18N = {
       {id:"supersun",sector:"Ciencia e I+D",where:"Institut Laue-Langevin · Grenoble",when:"2021–2025",title:"Fuente de neutrones ultrafríos SuperSUN",text:"Actualicé software y hardware para integrar nuevos equipos, desarrollé una HMI nueva con acceso remoto, programé secuencias automáticas para un control de proceso preciso y redacté la FDS.",tags:["PLC","HMI","Secuencias","FDS"],links:[["Ver el instrumento",L.supersun]]},
       {id:"ariane",sector:"Espacio",where:"CSG · Kourou (Guayana Francesa)",when:"2016–2021",title:"Ariane 5 y Ariane 6: control de tierra",text:"Diseño, especificaciones, software y FAT de sistemas de control del segmento de tierra de Ariane 5 (ELA-3 y complejo de satélites EPCU). Después, puesta en marcha y SAT de los sistemas de control de tierra en la nueva plataforma de Ariane 6.",tags:["Modicon M580","Beckhoff TwinCAT","FDS","FAT","SAT"]},
       {id:"helium",sector:"Freelance · Ciencia",where:"Institut Laue-Langevin · Grenoble",when:"2024–2026",title:"Gestión del helio del ILL",text:"Automatización de la gestión del helio: actualización del sistema que recupera el helio de los experimentos y lo trasvasa a los licuefactores (depuración y reescritura del PLC, actualización de la HMI, nuevos modos de operación, alarmas y notificaciones por email, FDS), y pesaje automático de los dewars de helio líquido, con lector de código e indicador de báscula por Modbus, informes, interfaz de usuario y protocolo TCP a medida con la aplicación de los usuarios.",tags:["Modicon M340","Modicon M262","Modbus","TCP a medida","FDS"]},
-      {id:"secop",sector:"Freelance · Ciencia",where:"ISSE",when:"2024–hoy",title:"SECoP para PLC",text:"Implementación en PLC de SECoP, el protocolo de comunicación con entornos de muestra coordinado por la ISSE, actualizada para cumplir la v2.0. Librería multiplataforma y generador de código que crea el nodo SEC a partir de su descripción.",tags:["SECoP v2.0","CODESYS","Python","TCP · JSON"],links:[["Especificación SECoP",L.secop],["ISSE",L.isse],["GitHub SECoP-PLC","https://github.com/SampleEnvironment/SECoP-PLC"]]},
+      {id:"secop",sector:"Freelance · Ciencia",where:"ISSE",when:"2024–2026",title:"SECoP para PLC",text:"Implementación en PLC de SECoP, el protocolo de comunicación con entornos de muestra coordinado por la ISSE, actualizada para cumplir la v2.0. Librería multiplataforma y generador de código que crea el nodo SEC a partir de su descripción.",tags:["SECoP v2.0","CODESYS","Python","TCP · JSON"],links:[["Especificación SECoP",L.secop],["ISSE",L.isse],["GitHub SECoP-PLC","https://github.com/SampleEnvironment/SECoP-PLC"]]},
       {id:"canopen",sector:"Freelance · Ciencia",where:"Maxon EPOS2",when:"2026",title:"Librería CANopen para bombas de alta presión",text:"Librería CODESYS generada a partir de la existente para Beckhoff TwinCAT, para el controlador de posición EPOS2 de Maxon (CiA 402) sobre Schneider M251, con la traducción automatizada en Python.",tags:["CANopen","CiA 402","CODESYS","Python"],links:[["Maxon EPOS2",L.epos2]]},
       {id:"naval",sector:"Naval",where:"General Electric",when:"2011–2013",title:"Banco de pruebas eléctrico para el portaaviones Queen Elizabeth",text:"PLC y HMI de una instalación de pruebas en tierra que conecta inductancias y condensadores a la red para ensayar la carga eléctrica del sistema de potencia del buque.",tags:["GE Fanuc","HMI","Naval"]}
     ],
@@ -324,13 +327,13 @@ const I18N = {
     "stack":[
       ["Autómatas (PLC)",["Schneider Electric","Beckhoff","Siemens","Omron","Rockwell","GE Fanuc"]],
       ["HMI y SCADA",["Vijeo Designer","Exor JMobile","InTouch","WinCC"]],
-      ["Comunicaciones",["OPC UA","Modbus","Profibus · EtherCAT","CANopen","SECoP","Protocolos TCP/IP a medida"]],
+      ["Comunicaciones",["OPC UA","Modbus","Profibus","EtherCAT","CANopen","SECoP","Protocolos TCP/IP a medida"]],
       ["IDEs PLC IEC 61131-3",["CODESYS Development System","Machine Expert","Control Expert","TwinCAT","TIA Portal"]],
       ["Herramientas",["Git · GitLab · Docker","Python","Simuladores Modbus, NTP, SMTP y OPC UA","PEAK PCAN"]]
     ],
     "career.eyebrow":"Trayectoria","career.title":"Experiencia",
     "jobs":[
-      ["2024 – hoy","Automation Engineer","Freelance","España, Francia y Suiza","Servicios para clientes del sector ciencia e I+D."],
+      ["2024 – hoy","Automation Engineer","Freelance","Málaga · en remoto y en planta","Servicios para clientes de ciencia e I+D. Ver actividad reciente."],
       ["2021 – 2024","Automation Engineer","ILL · Institut Laue-Langevin","Grenoble, Francia","Equipo SANE. Desarrollo y puesta en marcha de librerías de software PLC para distintos proyectos, control de SuperSUN, reguladores de alta presión de 1 GPa y una cámara de muestras con humedad y temperatura controladas."],
       ["2016 – 2021","Project Engineer · Technical Qualification","GTD","Barcelona y Guayana Francesa","Sistemas de control de tierra de Ariane 5 y Ariane 6: especificación, desarrollo, FAT y SAT."],
       ["2013 – 2016","Control Systems Software Engineer","Software Links Limited","Cardiff, Reino Unido","PLC, HMI y SCADA, puesta en marcha, variadores e instrumentación, gestión de proyectos y formación."],
@@ -341,7 +344,7 @@ const I18N = {
     "edu":[["Ingeniero de Telecomunicación","Universidad de Sevilla · 2001–2006"],["Proyecto fin de carrera, procesado de señal","Technische Universität Graz · 2007–2008"]],
     "langs.title":"Idiomas",
     "langs":[["Español","Nativo",5],["Francés","Profesional",4],["Inglés","Profesional",4],["Alemán","Básico",1]],
-    "contact.eyebrow":"Contacto","contact.title":"¿Tienes un proyecto?","contact.text":"Cuéntame qué necesitas: automatizar tu proceso, poner en marcha una instalación o una aplicación para controlar y monitorizar tus instalaciones. Respondo en español, inglés o francés.","contact.copy":"Copiar","contact.copied":"Copiado","contact.base":"Base","contact.baseVal":"Málaga · proyectos en España, Francia y Suiza",
+    "contact.eyebrow":"Contacto","contact.title":"¿Tienes un proyecto?","contact.text":"Cuéntame qué necesitas: automatizar tu proceso, poner en marcha una instalación o una aplicación para controlar y monitorizar tus instalaciones. Respondo en español, inglés o francés.","contact.copy":"Copiar","contact.copied":"Copiado","contact.base":"Base","contact.baseVal":"Málaga · en remoto y en planta para la puesta en marcha",
     "footer":"Ingeniería de automatización y control"
   },
   en:{
@@ -355,12 +358,12 @@ const I18N = {
     "who.role":"Automation Engineer · Freelance","who.where":"Málaga, Spain",
     "act.title":"Recent activity",
     "activity":[
+      {org:"Institut Laue-Langevin",title:"Langmuir and adsorption troughs",text:"On-site troubleshooting and re-coding of the serial link between the PLC and the instrument electronics.",status:"Ongoing",st:"ongoing",id:"langmuir"},
       {org:"Institut Laue-Langevin",title:"Helium storage",text:"PLC debug and rewrite, and HMI update, for the helium recovery system.",status:"In service",st:"live",id:"he-storage"},
-      {org:"ISSE",title:"SECoP v2.0 for PLCs",text:"Library and code generator. Integrated in high pressure; Langmuir and adsorption troughs ongoing.",status:"Ongoing",st:"ongoing",id:"secop"},
-      {org:"Institut Laue-Langevin",title:"CANopen library in CODESYS",text:"Control of the Maxon EPOS2 positioning controller for high-pressure pumps.",status:"Delivered",st:"done",id:"canopen"},
+      {org:"ISSE",title:"SECoP v2.0 for PLCs",text:"Library and code generator. Integrated in high pressure and in the Langmuir and adsorption troughs.",status:"Delivered",st:"done",id:"secop"},
       {org:"Institut Laue-Langevin",title:"Helium dewar scale",text:"Automated dewar code reading, weighing, reporting and user interface. Custom TCP protocol.",status:"In service",st:"live",id:"lhe-scale"}
     ],
-    "services.eyebrow":"Services","services.title":"What I do","services.intro":"I work per project or embedded in your team, remotely or on site for commissioning. I cover the whole cycle: specification, development, testing and commissioning. I also do reverse engineering, debug or upgrade your running program, and bring the specification up to date.",
+    "services.eyebrow":"Services","services.title":"What I do","services.intro":"I work per project or embedded in your team, remotely or on site for commissioning. I cover the whole cycle: specification, development, testing and commissioning. I also do reverse engineering, debug or upgrade your running program, and bring the specification up to date.<br><br><strong>Not sure where to start?</strong><br>I assess your plant and deliver a report with improvement proposals, or advise you as a consultant.",
     "services":[
       ["IEC 61131-3","PLC software","Programs, libraries and reusable function blocks, structured so other teams can build on them."],
       ["HMI · SCADA · User app","Supervision and control","Applications to control and monitor your facility: user interfaces, remote access, alarms and automated sequences."],
@@ -374,7 +377,7 @@ const I18N = {
       {id:"supersun",sector:"Science & R&D",where:"Institut Laue-Langevin · Grenoble",when:"2021–2025",title:"SuperSUN ultra-cold neutron source",text:"Upgraded software and hardware to integrate new equipment, built a new remote-access HMI, programmed automated sequences for precise process control and wrote the FDS.",tags:["PLC","HMI","Sequences","FDS"],links:[["See the instrument",L.supersun]]},
       {id:"ariane",sector:"Space",where:"CSG · Kourou (French Guiana)",when:"2016–2021",title:"Ariane 5 and Ariane 6 ground control",text:"Design, specifications, software and FAT of ground segment control systems for Ariane 5 (ELA-3 and the EPCU satellite complex). Then commissioning and SAT of the ground control systems at the new Ariane 6 launch site.",tags:["Modicon M580","Beckhoff TwinCAT","FDS","FAT","SAT"]},
       {id:"helium",sector:"Freelance · Science",where:"Institut Laue-Langevin · Grenoble",when:"2024–2026",title:"ILL helium management",text:"Automation of helium management: upgrade of the system that recovers helium from experiments and transfers it to the liquefiers (PLC debug and rewrite, HMI update, new operating modes, alarms and email notifications, FDS), and automated weighing of liquid helium dewars, with code reader and scale indicator over Modbus, reporting, user interface and a custom TCP protocol to the users' application.",tags:["Modicon M340","Modicon M262","Modbus","Custom TCP","FDS"]},
-      {id:"secop",sector:"Freelance · Science",where:"ISSE",when:"2024–now",title:"SECoP for PLCs",text:"PLC implementation of SECoP, the sample environment communication protocol coordinated by the ISSE, upgraded for v2.0 compliance. A multi-platform library plus a code generator that builds the SEC node from its description.",tags:["SECoP v2.0","CODESYS","Python","TCP · JSON"],links:[["SECoP specification",L.secop],["ISSE",L.isse],["GitHub SECoP-PLC","https://github.com/SampleEnvironment/SECoP-PLC"]]},
+      {id:"secop",sector:"Freelance · Science",where:"ISSE",when:"2024–2026",title:"SECoP for PLCs",text:"PLC implementation of SECoP, the sample environment communication protocol coordinated by the ISSE, upgraded for v2.0 compliance. A multi-platform library plus a code generator that builds the SEC node from its description.",tags:["SECoP v2.0","CODESYS","Python","TCP · JSON"],links:[["SECoP specification",L.secop],["ISSE",L.isse],["GitHub SECoP-PLC","https://github.com/SampleEnvironment/SECoP-PLC"]]},
       {id:"canopen",sector:"Freelance · Science",where:"Maxon EPOS2",when:"2026",title:"CANopen library for high-pressure pumps",text:"CODESYS library generated from the existing Beckhoff TwinCAT one, for the Maxon EPOS2 positioning controller (CiA 402) on Schneider M251, with the translation automated in Python.",tags:["CANopen","CiA 402","CODESYS","Python"],links:[["Maxon EPOS2",L.epos2]]},
       {id:"naval",sector:"Naval",where:"General Electric",when:"2011–2013",title:"Electrical test facility for the Queen Elizabeth aircraft carrier",text:"PLC and HMI for an onshore test facility that switches inductors and capacitors onto the grid to test the electrical load of the ship's power system.",tags:["GE Fanuc","HMI","Naval"]}
     ],
@@ -382,13 +385,13 @@ const I18N = {
     "stack":[
       ["PLCs",["Schneider Electric","Beckhoff","Siemens","Omron","Rockwell","GE Fanuc"]],
       ["HMI and SCADA",["Vijeo Designer","Exor JMobile","InTouch","WinCC"]],
-      ["Communications",["OPC UA","Modbus","Profibus · EtherCAT","CANopen","SECoP","Custom TCP/IP protocols"]],
+      ["Communications",["OPC UA","Modbus","Profibus","EtherCAT","CANopen","SECoP","Custom TCP/IP protocols"]],
       ["PLC IEC 61131-3 IDEs",["CODESYS Development System","Machine Expert","Control Expert","TwinCAT","TIA Portal"]],
       ["Tools",["Git · GitLab · Docker","Python","Modbus, NTP, SMTP and OPC UA simulators","PEAK PCAN"]]
     ],
     "career.eyebrow":"Career","career.title":"Experience",
     "jobs":[
-      ["2024 – now","Automation Engineer","Freelance","Spain, France and Switzerland","Services for clients in the science and R&D sector."],
+      ["2024 – now","Automation Engineer","Freelance","Málaga-based · remote and on site","Services for science and R&D clients. See recent activity."],
       ["2021 – 2024","Automation Engineer","ILL · Institut Laue-Langevin","Grenoble, France","SANE team. PLC software libraries development and commissioning for different projects, SuperSUN controls, 1 GPa high-pressure regulators and a humidity and temperature controlled sample chamber."],
       ["2016 – 2021","Project Engineer · Technical Qualification","GTD","Barcelona and French Guiana","Ariane 5 and Ariane 6 ground control systems: specification, development, FAT and SAT."],
       ["2013 – 2016","Control Systems Software Engineer","Software Links Limited","Cardiff, UK","PLC, HMI and SCADA, commissioning, drives and instruments, project management and training."],
@@ -399,7 +402,7 @@ const I18N = {
     "edu":[["Telecommunications Engineer","Universidad de Sevilla · 2001–2006"],["Master thesis, signal processing","Technische Universität Graz · 2007–2008"]],
     "langs.title":"Languages",
     "langs":[["Spanish","Native",5],["French","Full professional",4],["English","Full professional",4],["German","Elementary",1]],
-    "contact.eyebrow":"Contact","contact.title":"Have a project?","contact.text":"Tell me what you need: automate your process, commission a facility, or a user application to control and monitor your facilities. I reply in English, Spanish or French.","contact.copy":"Copy","contact.copied":"Copied","contact.base":"Based","contact.baseVal":"Málaga · projects in Spain, France and Switzerland",
+    "contact.eyebrow":"Contact","contact.title":"Have a project?","contact.text":"Tell me what you need: automate your process, commission a facility, or a user application to control and monitor your facilities. I reply in English, Spanish or French.","contact.copy":"Copy","contact.copied":"Copied","contact.base":"Based","contact.baseVal":"Málaga-based · remote work, on site for commissioning",
     "footer":"Automation and controls engineering"
   },
   fr:{
@@ -413,12 +416,12 @@ const I18N = {
     "who.role":"Ingénieur automaticien · Freelance","who.where":"Málaga, Espagne",
     "act.title":"Activité récente",
     "activity":[
+      {org:"Institut Laue-Langevin",title:"Cuves de Langmuir et d'adsorption",text:"Diagnostic sur site et recodage de la liaison série entre l'automate et l'électronique de l'instrument.",status:"En cours",st:"ongoing",id:"langmuir"},
       {org:"Institut Laue-Langevin",title:"Stockage d'hélium",text:"Débogage et réécriture de l'automate, et mise à jour de l'IHM du système de récupération d'hélium.",status:"En service",st:"live",id:"he-storage"},
-      {org:"ISSE",title:"SECoP v2.0 pour automates",text:"Bibliothèque et générateur de code. Intégré en haute pression ; cuves de Langmuir et d'adsorption en cours.",status:"En cours",st:"ongoing",id:"secop"},
-      {org:"Institut Laue-Langevin",title:"Bibliothèque CANopen sous CODESYS",text:"Pilotage du contrôleur de positionnement Maxon EPOS2 pour des pompes haute pression.",status:"Livré",st:"done",id:"canopen"},
+      {org:"ISSE",title:"SECoP v2.0 pour automates",text:"Bibliothèque et générateur de code. Intégré en haute pression et dans les cuves de Langmuir et d'adsorption.",status:"Livré",st:"done",id:"secop"},
       {org:"Institut Laue-Langevin",title:"Balance de dewars d'hélium",text:"Lecture automatique du code des dewars, pesée, rapports et interface utilisateur. Protocole TCP sur mesure.",status:"En service",st:"live",id:"lhe-scale"}
     ],
-    "services.eyebrow":"Services","services.title":"Ce que je fais","services.intro":"J'interviens au forfait ou en renfort de votre équipe, à distance ou sur site pour la mise en service. Je couvre tout le cycle : spécification, développement, essais et mise en service. Je fais aussi de la rétro-ingénierie, je débogue ou fais évoluer votre programme en service et je mets à jour la spécification.",
+    "services.eyebrow":"Services","services.title":"Ce que je fais","services.intro":"J'interviens au forfait ou en renfort de votre équipe, à distance ou sur site pour la mise en service. Je couvre tout le cycle : spécification, développement, essais et mise en service. Je fais aussi de la rétro-ingénierie, je débogue ou fais évoluer votre programme en service et je mets à jour la spécification.<br><br><strong>Vous ne savez pas par où commencer ?</strong><br>Je réalise un diagnostic de votre installation avec rapport et propositions d'amélioration, ou je vous accompagne en conseil.",
     "services":[
       ["IEC 61131-3","Logiciel automate","Programmes, bibliothèques et blocs fonctionnels réutilisables, structurés pour que d'autres équipes puissent s'en servir."],
       ["IHM · SCADA · App utilisateur","Supervision et pilotage","Applications pour piloter et superviser votre installation : interfaces utilisateur, accès à distance, alarmes et séquences automatiques."],
@@ -432,7 +435,7 @@ const I18N = {
       {id:"supersun",sector:"Science et R&D",where:"Institut Laue-Langevin · Grenoble",when:"2021–2025",title:"Source de neutrons ultra-froids SuperSUN",text:"J'ai fait évoluer le logiciel et le matériel pour intégrer de nouveaux équipements, développé une nouvelle IHM avec accès à distance, programmé des séquences automatiques pour un pilotage précis du procédé et rédigé la FDS.",tags:["Automate","IHM","Séquences","FDS"],links:[["Voir l'instrument",L.supersun]]},
       {id:"ariane",sector:"Spatial",where:"CSG · Kourou (Guyane)",when:"2016–2021",title:"Ariane 5 et Ariane 6 : contrôle-commande sol",text:"Conception, spécifications, logiciel et FAT des systèmes de contrôle-commande du segment sol d'Ariane 5 (ELA-3 et ensemble de préparation des charges utiles EPCU). Puis mise en service et SAT du contrôle-commande sol du nouveau pas de tir Ariane 6.",tags:["Modicon M580","Beckhoff TwinCAT","FDS","FAT","SAT"]},
       {id:"helium",sector:"Freelance · Science",where:"Institut Laue-Langevin · Grenoble",when:"2024–2026",title:"Gestion de l'hélium de l'ILL",text:"Automatisation de la gestion de l'hélium : mise à niveau du système qui récupère l'hélium des expériences et le transfère vers les liquéfacteurs (débogage et réécriture de l'automate, mise à jour de l'IHM, nouveaux modes de fonctionnement, alarmes et notifications par e-mail, FDS), et pesée automatique des dewars d'hélium liquide, avec lecteur de code et indicateur de pesage en Modbus, rapports, interface utilisateur et protocole TCP sur mesure vers l'application des utilisateurs.",tags:["Modicon M340","Modicon M262","Modbus","TCP sur mesure","FDS"]},
-      {id:"secop",sector:"Freelance · Science",where:"ISSE",when:"2024–auj.",title:"SECoP pour automates",text:"Implémentation automate de SECoP, le protocole de communication des environnements échantillon coordonné par l'ISSE, mise en conformité avec la v2.0. Bibliothèque multiplateforme et générateur de code qui construit le nœud SEC à partir de sa description.",tags:["SECoP v2.0","CODESYS","Python","TCP · JSON"],links:[["Spécification SECoP",L.secop],["ISSE",L.isse],["GitHub SECoP-PLC","https://github.com/SampleEnvironment/SECoP-PLC"]]},
+      {id:"secop",sector:"Freelance · Science",where:"ISSE",when:"2024–2026",title:"SECoP pour automates",text:"Implémentation automate de SECoP, le protocole de communication des environnements échantillon coordonné par l'ISSE, mise en conformité avec la v2.0. Bibliothèque multiplateforme et générateur de code qui construit le nœud SEC à partir de sa description.",tags:["SECoP v2.0","CODESYS","Python","TCP · JSON"],links:[["Spécification SECoP",L.secop],["ISSE",L.isse],["GitHub SECoP-PLC","https://github.com/SampleEnvironment/SECoP-PLC"]]},
       {id:"canopen",sector:"Freelance · Science",where:"Maxon EPOS2",when:"2026",title:"Bibliothèque CANopen pour pompes haute pression",text:"Bibliothèque CODESYS générée à partir de celle existante pour Beckhoff TwinCAT, pour le contrôleur de positionnement Maxon EPOS2 (CiA 402) sur Schneider M251, avec une traduction automatisée en Python.",tags:["CANopen","CiA 402","CODESYS","Python"],links:[["Maxon EPOS2",L.epos2]]},
       {id:"naval",sector:"Naval",where:"General Electric",when:"2011–2013",title:"Banc d'essai électrique pour le porte-avions Queen Elizabeth",text:"Automate et IHM d'une installation d'essai à terre qui connecte des inductances et des condensateurs au réseau pour tester la charge électrique du système de puissance du navire.",tags:["GE Fanuc","IHM","Naval"]}
     ],
@@ -440,13 +443,13 @@ const I18N = {
     "stack":[
       ["Automates",["Schneider Electric","Beckhoff","Siemens","Omron","Rockwell","GE Fanuc"]],
       ["IHM et SCADA",["Vijeo Designer","Exor JMobile","InTouch","WinCC"]],
-      ["Communications",["OPC UA","Modbus","Profibus · EtherCAT","CANopen","SECoP","Protocoles TCP/IP sur mesure"]],
+      ["Communications",["OPC UA","Modbus","Profibus","EtherCAT","CANopen","SECoP","Protocoles TCP/IP sur mesure"]],
       ["IDE automates IEC 61131-3",["CODESYS Development System","Machine Expert","Control Expert","TwinCAT","TIA Portal"]],
       ["Outils",["Git · GitLab · Docker","Python","Simulateurs Modbus, NTP, SMTP et OPC UA","PEAK PCAN"]]
     ],
     "career.eyebrow":"Parcours","career.title":"Expérience",
     "jobs":[
-      ["2024 – auj.","Ingénieur automaticien","Freelance","Espagne, France et Suisse","Prestations pour des clients du secteur science et R&D."],
+      ["2024 – auj.","Ingénieur automaticien","Freelance","Basé à Málaga · à distance et sur site","Prestations pour des clients du secteur science et R&D. Voir l'activité récente."],
       ["2021 – 2024","Ingénieur automaticien","ILL · Institut Laue-Langevin","Grenoble","Équipe SANE. Développement et mise en service de bibliothèques logicielles automates pour différents projets, contrôle-commande de SuperSUN, régulateurs haute pression 1 GPa et chambre d'échantillons à humidité et température régulées."],
       ["2016 – 2021","Ingénieur projet · Qualification technique","GTD","Barcelone et Guyane","Contrôle-commande sol d'Ariane 5 et Ariane 6 : spécification, développement, FAT et SAT."],
       ["2013 – 2016","Control Systems Software Engineer","Software Links Limited","Cardiff, Royaume-Uni","Automates, IHM et SCADA, mise en service, variateurs et instrumentation, gestion de projets et formation."],
@@ -457,7 +460,7 @@ const I18N = {
     "edu":[["Ingénieur en télécommunications","Universidad de Sevilla · 2001–2006"],["Mémoire de master, traitement du signal","Technische Universität Graz · 2007–2008"]],
     "langs.title":"Langues",
     "langs":[["Espagnol","Langue maternelle",5],["Français","Professionnel complet",4],["Anglais","Professionnel complet",4],["Allemand","Notions",1]],
-    "contact.eyebrow":"Contact","contact.title":"Un projet ?","contact.text":"Dites-moi ce dont vous avez besoin : automatiser votre procédé, mettre en service une installation ou une application pour piloter et superviser vos installations. Je réponds en français, en anglais ou en espagnol.","contact.copy":"Copier","contact.copied":"Copié","contact.base":"Basé à","contact.baseVal":"Málaga · projets en Espagne, France et Suisse",
+    "contact.eyebrow":"Contact","contact.title":"Un projet ?","contact.text":"Dites-moi ce dont vous avez besoin : automatiser votre procédé, mettre en service une installation ou une application pour piloter et superviser vos installations. Je réponds en français, en anglais ou en espagnol.","contact.copy":"Copier","contact.copied":"Copié","contact.base":"Basé à","contact.baseVal":"Basé à Málaga · à distance, sur site pour la mise en service",
     "footer":"Ingénierie en automatisme et contrôle-commande"
   }
 };
@@ -515,13 +518,6 @@ document.querySelectorAll(".langs button").forEach(b => b.addEventListener("clic
   try { localStorage.setItem("zc-lang", current); } catch(e){}
   try { const u = new URL(location.href); u.searchParams.set("lang", current); history.replaceState(null, "", u); } catch(e){}
 }));
-
-document.getElementById("copy-mail").addEventListener("click", e => {
-  const btn = e.currentTarget, addr = "hello@zeuscastillo.com";
-  const done = () => { btn.textContent = I18N[current]["contact.copied"]; setTimeout(() => btn.textContent = I18N[current]["contact.copy"], 1600); };
-  const fallback = () => { const r = document.createRange(); r.selectNodeContents(document.getElementById("mail")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
-  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).then(done, fallback); else fallback();
-});
 </script>
 
 </body>
